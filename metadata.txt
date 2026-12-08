@@ -1,0 +1,14 @@
+[general]
+name=Level 1A Wetland Assessment
+qgisMinimumVersion=3.4
+qgisMaximumVersion=3.99
+description=Calculates Level 1A hectares directly from classified wetland, buffer and catchment polygon layers.
+version=0.3.1
+author=Matthew Gordijn / Microsoft Copilot
+email=
+about=Polygonizes a classified land-cover raster, validates and maps classes, and calculates hectares in the exact Level 1A spreadsheet order.
+category=Vector
+icon=icon.svg
+experimental=True
+[processing]
+provider=no
